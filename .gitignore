@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large regenerable StatsBomb event cache (rebuild with: python3 build_data.py --refetch)
+england_events.pkl
+
+# QA artifacts
+probe/
+probe2/
+
+# Render intermediates
+videos/_*.mp4
+videos/_*.wav
+videos/*.log
+
+# Local Claude settings
+.claude/
